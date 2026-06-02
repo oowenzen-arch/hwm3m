@@ -1,0 +1,159 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    padding: 15px 50px;
+    background-color: rgb(5, 66, 43);
+    color: rgb(255, 255, 255);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo:hover {
+    color: black;
+    transform: rotate(2deg);
+}
+
+.logo img {
+    width: 40px;
+}
+
+
+
+li a {
+    color: black;
+    font-size: 25px;
+}
+
+.nav-link {
+    display: flex;
+    list-style: none;
+    gap: 100px;
+    padding: 15px 10%;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: white;
+}
+
+body {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('form.jpeg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.container {
+    padding-top: 90px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.form-box {
+    width: 60%;
+    max-width: 380px;
+    padding: 30px;
+    border-radius: 18px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.input {
+    margin-bottom: 15px;
+    margin-right: 10px;
+}
+
+label {
+    color: white;
+    display: block;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #2a5338;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+}
+
+label {
+
+    color: white;
+    display: block;
+    margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px;
+        align-items: center;
+    }
+.logo {
+    gap: 5px;
+}
+    
+    .logo h1 {
+        font-size: 18px;
+    }
+
+    .logo img {
+        font-size: 25px;
+    }
+    .nav-link {
+        gap: 10px;
+        padding: 0;
+    
+    }
+
+    .nav-link a{
+        font-size: 14px;
+    }
+
+
+
+
+}

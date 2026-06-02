@@ -1,0 +1,234 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+body {
+    background-color: rgb(13, 87, 59);
+}
+
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: rgb(5, 66, 43);
+    color: rgb(255, 255, 255);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo:hover {
+    color: black;
+    transform: rotate(2deg);
+}
+
+.logo img {
+    width: 40px;
+}
+
+li a:hover {
+    color: black;
+}
+
+.nav-link {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    padding: 0;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: white;
+}
+
+.cover {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+
+.slide {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    animation: slide 12s infinite;
+}
+
+.slide img {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+@keyframes slide {
+
+    0%,
+    25% {
+        transform: translateX(0);
+    }
+
+    33%,
+    58% {
+        transform: translateX(-100vw);
+    }
+
+    66%,
+    91% {
+        transform: translateX(-200vw);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.pengurus {
+    margin-top: 25px;
+    gap: 25px;
+}
+
+.pengurus h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cont-card {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    margin-bottom: 50px;
+    background: rgb(255, 255, 255);
+    border-radius: 15px;
+    overflow: hidden;
+   box-shadow: rgb(254, 254, 255) 0px 20px 30px -10px;
+    transition: 0.5s;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h2 {
+    text-align: center;
+}
+
+.card p {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.moment {
+    margin-top: 20px;
+    gap: 25px;
+}
+
+.moment h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+
+.cont-moment {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+.card2 {
+    width: 300px;
+    margin-bottom: 50px;
+    background: rgb(255, 255, 255);
+    border-radius: 15px;
+    overflow: hidden;
+   box-shadow: rgb(5, 5, 5) 0px 20px 30px -10px;
+}
+
+.card2 img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card2 h2 {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.card2 p {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.ayo {
+    margin-top: 20px;
+    background: rgb(5, 66, 43);;
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        padding: 15px;
+        
+    }
+
+    .nav-link {
+        gap: 10px;
+        padding: 0;
+        font-size: 14px;
+    }
+
+.logo h1 {
+    font-size: 18px;
+}
+
+.logo img {
+    width: 25px;
+}
+ 
+.ayo {
+    font-size: 14px;
+}
+
+}
